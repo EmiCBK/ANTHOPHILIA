@@ -1,0 +1,6 @@
+SapoNenufar(Clone): bala real 24->23; rojo=True; normal=True
+MosquitoEnemigo(Clone): bala real 3->2; rojo=True; normal=True
+Mosquito: muerte tras impactos seguidos restaura RGB y conserva alpha=True
+CocodriloEnemigo(Clone): invencible rechaza dano sin destello=True
+CocodriloEnemigo(Clone): bala real 14->13; rojo=True; normal=True
+JefeSapo(Clone): bala real 100->99; rojo=True; normal=True

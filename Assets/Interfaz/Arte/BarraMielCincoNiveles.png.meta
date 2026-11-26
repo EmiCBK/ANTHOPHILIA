@@ -1,0 +1,352 @@
+fileFormatVersion: 2
+guid: 42cc13ba3ddbe914f91e5c792918f1d9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6558230588520420634
+    second: BarraMielCincoNiveles_0
+  - first:
+      213: -2311649315323438833
+    second: BarraMielCincoNiveles_1
+  - first:
+      213: -4314820574412813046
+    second: BarraMielCincoNiveles_2
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Miel_000
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 804
+        width: 1034
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: -512, y: -2.159998}
+        - {x: -464, y: 90.72}
+        - {x: -449, y: 103.68}
+        - {x: -340, y: 103.68}
+        - {x: -327, y: 90.72}
+        - {x: -307, y: 58.32}
+        - {x: 447, y: 58.32}
+        - {x: 477, y: 49.679996}
+        - {x: 497, y: 30.239998}
+        - {x: 514, y: 0}
+        - {x: 512, y: -23.760002}
+        - {x: 497, y: -51.840004}
+        - {x: 477, y: -66.96}
+        - {x: 457, y: -71.28}
+        - {x: -308, y: -71.28}
+        - {x: -327, y: -99.35999}
+        - {x: -340, y: -106.92}
+        - {x: -449, y: -106.92}
+        - {x: -465, y: -97.2}
+      physicsShape: []
+      tessellationDetail: 1
+      bones: []
+      spriteID: 9e9ec291cff74254495a13b4a3c5b6ac
+      internalID: 81926711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miel_025
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 592
+        width: 1034
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: -512, y: -2.119998}
+        - {x: -464, y: 89.04}
+        - {x: -449, y: 101.76}
+        - {x: -340, y: 101.76}
+        - {x: -327, y: 89.04}
+        - {x: -307, y: 57.239998}
+        - {x: 447, y: 57.239998}
+        - {x: 477, y: 48.76}
+        - {x: 497, y: 29.679996}
+        - {x: 514, y: 0}
+        - {x: 512, y: -23.320004}
+        - {x: 497, y: -50.88}
+        - {x: 477, y: -65.72}
+        - {x: 457, y: -69.96}
+        - {x: -308, y: -69.96}
+        - {x: -327, y: -97.52}
+        - {x: -340, y: -104.94}
+        - {x: -449, y: -104.94}
+        - {x: -465, y: -95.399994}
+      physicsShape: []
+      tessellationDetail: 1
+      bones: []
+      spriteID: 0532f0571385780438f3be7c3ab07428
+      internalID: 1390501237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miel_050
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 386
+        width: 1034
+        height: 204
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: -512, y: -2.039998}
+        - {x: -464, y: 85.68}
+        - {x: -449, y: 97.92}
+        - {x: -340, y: 97.92}
+        - {x: -327, y: 85.68}
+        - {x: -307, y: 55.079998}
+        - {x: 447, y: 55.079998}
+        - {x: 477, y: 46.92}
+        - {x: 497, y: 28.559998}
+        - {x: 514, y: 0}
+        - {x: 512, y: -22.440002}
+        - {x: 497, y: -48.960003}
+        - {x: 477, y: -63.24}
+        - {x: 457, y: -67.32}
+        - {x: -308, y: -67.32}
+        - {x: -327, y: -93.84}
+        - {x: -340, y: -100.98}
+        - {x: -449, y: -100.98}
+        - {x: -465, y: -91.799995}
+      physicsShape: []
+      tessellationDetail: 1
+      bones: []
+      spriteID: 64c7b56f10a14fc47bb64b73c0d1f6b8
+      internalID: -1900223768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miel_075
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 184
+        width: 1034
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: -512, y: -2.019998}
+        - {x: -464, y: 84.840004}
+        - {x: -449, y: 96.96}
+        - {x: -340, y: 96.96}
+        - {x: -327, y: 84.840004}
+        - {x: -307, y: 54.54}
+        - {x: 447, y: 54.54}
+        - {x: 477, y: 46.46}
+        - {x: 497, y: 28.279997}
+        - {x: 514, y: 0}
+        - {x: 512, y: -22.220003}
+        - {x: 497, y: -48.480003}
+        - {x: 477, y: -62.62}
+        - {x: 457, y: -66.659996}
+        - {x: 243, y: -66.659996}
+        - {x: 233, y: -70.700005}
+        - {x: 232, y: -82.82001}
+        - {x: 224, y: -90.899994}
+        - {x: 213, y: -90.899994}
+        - {x: 203, y: -84.840004}
+        - {x: 200, y: -74.74}
+        - {x: 201, y: -66.659996}
+        - {x: 63, y: -66.659996}
+        - {x: 51, y: -70.700005}
+        - {x: 50, y: -82.82001}
+        - {x: 42, y: -88.88}
+        - {x: 31, y: -88.88}
+        - {x: 20, y: -82.82001}
+        - {x: 16, y: -70.700005}
+        - {x: 11, y: -66.659996}
+        - {x: -308, y: -66.659996}
+        - {x: -327, y: -92.92}
+        - {x: -340, y: -99.99}
+        - {x: -449, y: -99.99}
+        - {x: -465, y: -90.899994}
+      physicsShape: []
+      tessellationDetail: 1
+      bones: []
+      spriteID: 69eb882bca5de9e418f1e8fe6926ef95
+      internalID: -239596903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miel_100
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 0
+        width: 1034
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: -512, y: -1.8399982}
+        - {x: -464, y: 77.28}
+        - {x: -449, y: 88.32}
+        - {x: -340, y: 88.32}
+        - {x: -327, y: 77.28}
+        - {x: -307, y: 49.68}
+        - {x: 447, y: 49.68}
+        - {x: 477, y: 42.32}
+        - {x: 497, y: 25.759998}
+        - {x: 514, y: 0}
+        - {x: 512, y: -20.240002}
+        - {x: 497, y: -44.160004}
+        - {x: 477, y: -57.04}
+        - {x: 457, y: -60.719997}
+        - {x: -308, y: -60.719997}
+        - {x: -327, y: -84.64}
+        - {x: -340, y: -91.08}
+        - {x: -449, y: -91.08}
+        - {x: -465, y: -82.799995}
+      physicsShape: []
+      tessellationDetail: 1
+      bones: []
+      spriteID: 395c385f076f1d7459cd890a89596473
+      internalID: -732368914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f8762dc55c2b43347b48fe821e6df40c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Miel_000: 81926711
+      Miel_025: 1390501237
+      Miel_050: -1900223768
+      Miel_075: -239596903
+      Miel_100: -732368914
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

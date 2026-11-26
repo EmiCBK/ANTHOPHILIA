@@ -1,0 +1,16 @@
+ANTHOPHILIA · COCODRILO
+
+96 sprites PNG RGBA de 640 × 640 px, con pivote común en el suelo.
+Unity, pivote personalizado (x, y): (0.5, 0.15625).
+Reproduce los fotogramas numerados a 24 fps.
+
+01 · Caminata. Loop. El personaje mira hacia la izquierda y avanza en línea recta.
+02 · Caminata con mirada hacia delante. Reproducir una vez y regresar a la caminata.
+03 · Caminata con mirada hacia atrás. Reproducir una vez y regresar a la caminata.
+04 · Disparo en marcha. Reproducir una vez. El cañón va fijo al cuerpo. El destello y el humo salen por la boca del cañón.
+
+Activa el disparo con la bala existente al comenzar el fotograma 011 (0.417 s).
+La boca del cañón está cerca de (420, 73) px en el fotograma 011, medidos
+desde la esquina superior izquierda del PNG.
+El GIF simula el desplazamiento. Los PNG usan un pivote fijo para que Unity mueva al personaje.
+Para caminar hacia el lado contrario, refleja el sprite y la posición del punto de salida.

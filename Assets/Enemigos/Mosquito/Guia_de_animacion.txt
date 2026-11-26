@@ -1,0 +1,19 @@
+ANTHOPHILIA · MOSQUITO
+
+Sprites RGBA de 512 × 512 px con pivote centrado (0.5, 0.5).
+Reproduce los PNG en orden numérico a 24 fotogramas por segundo.
+El mosquito se limita a seguir a Anton. Usa los ciclos de vuelo según la dirección del movimiento.
+
+01_Vuelo_en_sitio | 24 PNG | 24 fps | Loop
+02_Detecta_a_Anton | 12 PNG | 24 fps | Una vez
+03_Arranque | 12 PNG | 24 fps | Una vez
+04_Persecucion_horizontal | 16 PNG | 24 fps | Loop
+05_Persecucion_subiendo | 16 PNG | 24 fps | Loop
+06_Persecucion_bajando | 16 PNG | 24 fps | Loop
+07_Giro | 12 PNG | 24 fps | Una vez
+08_Frenado | 12 PNG | 24 fps | Una vez
+
+Los ciclos miran a la izquierda. Invierte flipX para el vuelo hacia la derecha.
+El giro ya pasa de izquierda a derecha en sus fotogramas. Invierte el clip completo
+para girar de derecha a izquierda. Actualiza la orientación del ciclo al terminar el giro.
+El GIF muestra los clips consecutivos y desplaza el dibujo para ilustrar la persecución.

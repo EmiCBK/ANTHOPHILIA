@@ -1,0 +1,1903 @@
+{
+  "personaje": "Jefe Sapo",
+  "canvas": [
+    2048,
+    2048
+  ],
+  "pivot": [
+    0.5,
+    0.0625
+  ],
+  "pixelsPerUnit": 400,
+  "timelineFps": 24,
+  "palette": [
+    [
+      157,
+      172,
+      76
+    ],
+    [
+      211,
+      210,
+      139
+    ],
+    [
+      106,
+      150,
+      128
+    ],
+    [
+      17,
+      20,
+      4
+    ],
+    [
+      253,
+      252,
+      253
+    ],
+    [
+      68,
+      83,
+      47
+    ]
+  ],
+  "animaciones": [
+    {
+      "name": "01_Entrada_Agua",
+      "loop": false,
+      "keyframes": 36,
+      "totalTicks": 36,
+      "durationSeconds": 1.5,
+      "timeline": [
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_000.png",
+          "tick": 0,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_001.png",
+          "tick": 1,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_002.png",
+          "tick": 2,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_003.png",
+          "tick": 3,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_004.png",
+          "tick": 4,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_005.png",
+          "tick": 5,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_006.png",
+          "tick": 6,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_007.png",
+          "tick": 7,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_008.png",
+          "tick": 8,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_009.png",
+          "tick": 9,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_010.png",
+          "tick": 10,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_011.png",
+          "tick": 11,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_012.png",
+          "tick": 12,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_013.png",
+          "tick": 13,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_014.png",
+          "tick": 14,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_015.png",
+          "tick": 15,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_016.png",
+          "tick": 16,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_017.png",
+          "tick": 17,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_018.png",
+          "tick": 18,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_019.png",
+          "tick": 19,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_020.png",
+          "tick": 20,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_021.png",
+          "tick": 21,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_022.png",
+          "tick": 22,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_023.png",
+          "tick": 23,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_024.png",
+          "tick": 24,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_025.png",
+          "tick": 25,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_026.png",
+          "tick": 26,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_027.png",
+          "tick": 27,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_028.png",
+          "tick": 28,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_029.png",
+          "tick": 29,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_030.png",
+          "tick": 30,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_031.png",
+          "tick": 31,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_032.png",
+          "tick": 32,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_033.png",
+          "tick": 33,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_034.png",
+          "tick": 34,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/01_Entrada_Agua/01_Entrada_Agua_035.png",
+          "tick": 35,
+          "holdTicks": 1
+        }
+      ],
+      "originalDrawings": 12,
+      "canvas": [
+        2048,
+        2048
+      ],
+      "pivot": [
+        0.5,
+        0.0625
+      ]
+    },
+    {
+      "name": "02_Fase1_Reposo",
+      "loop": true,
+      "keyframes": 36,
+      "totalTicks": 36,
+      "durationSeconds": 1.5,
+      "timeline": [
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_000.png",
+          "tick": 0,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_001.png",
+          "tick": 1,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_002.png",
+          "tick": 2,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_003.png",
+          "tick": 3,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_004.png",
+          "tick": 4,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_005.png",
+          "tick": 5,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_006.png",
+          "tick": 6,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_007.png",
+          "tick": 7,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_008.png",
+          "tick": 8,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_009.png",
+          "tick": 9,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_010.png",
+          "tick": 10,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_011.png",
+          "tick": 11,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_012.png",
+          "tick": 12,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_013.png",
+          "tick": 13,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_014.png",
+          "tick": 14,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_015.png",
+          "tick": 15,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_016.png",
+          "tick": 16,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_017.png",
+          "tick": 17,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_018.png",
+          "tick": 18,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_019.png",
+          "tick": 19,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_020.png",
+          "tick": 20,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_021.png",
+          "tick": 21,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_022.png",
+          "tick": 22,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_023.png",
+          "tick": 23,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_024.png",
+          "tick": 24,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_025.png",
+          "tick": 25,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_026.png",
+          "tick": 26,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_027.png",
+          "tick": 27,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_028.png",
+          "tick": 28,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_029.png",
+          "tick": 29,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_030.png",
+          "tick": 30,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_031.png",
+          "tick": 31,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_032.png",
+          "tick": 32,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_033.png",
+          "tick": 33,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_034.png",
+          "tick": 34,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/02_Fase1_Reposo/02_Fase1_Reposo_035.png",
+          "tick": 35,
+          "holdTicks": 1
+        }
+      ],
+      "originalDrawings": 12,
+      "canvas": [
+        2048,
+        2048
+      ],
+      "pivot": [
+        0.5,
+        0.0625
+      ]
+    },
+    {
+      "name": "03_Ataque_Lengua",
+      "loop": false,
+      "keyframes": 36,
+      "totalTicks": 36,
+      "durationSeconds": 1.5,
+      "timeline": [
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_000.png",
+          "tick": 0,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_001.png",
+          "tick": 1,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_002.png",
+          "tick": 2,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_003.png",
+          "tick": 3,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_004.png",
+          "tick": 4,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_005.png",
+          "tick": 5,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_006.png",
+          "tick": 6,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_007.png",
+          "tick": 7,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_008.png",
+          "tick": 8,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_009.png",
+          "tick": 9,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_010.png",
+          "tick": 10,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_011.png",
+          "tick": 11,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_012.png",
+          "tick": 12,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_013.png",
+          "tick": 13,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_014.png",
+          "tick": 14,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_015.png",
+          "tick": 15,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_016.png",
+          "tick": 16,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_017.png",
+          "tick": 17,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_018.png",
+          "tick": 18,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_019.png",
+          "tick": 19,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_020.png",
+          "tick": 20,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_021.png",
+          "tick": 21,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_022.png",
+          "tick": 22,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_023.png",
+          "tick": 23,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_024.png",
+          "tick": 24,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_025.png",
+          "tick": 25,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_026.png",
+          "tick": 26,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_027.png",
+          "tick": 27,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_028.png",
+          "tick": 28,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_029.png",
+          "tick": 29,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_030.png",
+          "tick": 30,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_031.png",
+          "tick": 31,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_032.png",
+          "tick": 32,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_033.png",
+          "tick": 33,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_034.png",
+          "tick": 34,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/03_Ataque_Lengua/03_Ataque_Lengua_035.png",
+          "tick": 35,
+          "holdTicks": 1
+        }
+      ],
+      "originalDrawings": 12,
+      "canvas": [
+        4096,
+        2048
+      ],
+      "pivot": [
+        0.75,
+        0.0625
+      ]
+    },
+    {
+      "name": "04_Escupir_Mosquitos",
+      "loop": false,
+      "keyframes": 36,
+      "totalTicks": 36,
+      "durationSeconds": 1.5,
+      "timeline": [
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_000.png",
+          "tick": 0,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_001.png",
+          "tick": 1,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_002.png",
+          "tick": 2,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_003.png",
+          "tick": 3,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_004.png",
+          "tick": 4,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_005.png",
+          "tick": 5,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_006.png",
+          "tick": 6,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_007.png",
+          "tick": 7,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_008.png",
+          "tick": 8,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_009.png",
+          "tick": 9,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_010.png",
+          "tick": 10,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_011.png",
+          "tick": 11,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_012.png",
+          "tick": 12,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_013.png",
+          "tick": 13,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_014.png",
+          "tick": 14,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_015.png",
+          "tick": 15,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_016.png",
+          "tick": 16,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_017.png",
+          "tick": 17,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_018.png",
+          "tick": 18,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_019.png",
+          "tick": 19,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_020.png",
+          "tick": 20,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_021.png",
+          "tick": 21,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_022.png",
+          "tick": 22,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_023.png",
+          "tick": 23,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_024.png",
+          "tick": 24,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_025.png",
+          "tick": 25,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_026.png",
+          "tick": 26,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_027.png",
+          "tick": 27,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_028.png",
+          "tick": 28,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_029.png",
+          "tick": 29,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_030.png",
+          "tick": 30,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_031.png",
+          "tick": 31,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_032.png",
+          "tick": 32,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_033.png",
+          "tick": 33,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_034.png",
+          "tick": 34,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/04_Escupir_Mosquitos/04_Escupir_Mosquitos_035.png",
+          "tick": 35,
+          "holdTicks": 1
+        }
+      ],
+      "originalDrawings": 12,
+      "canvas": [
+        2048,
+        2048
+      ],
+      "pivot": [
+        0.5,
+        0.0625
+      ]
+    },
+    {
+      "name": "05_Transicion_Fase2",
+      "loop": false,
+      "keyframes": 36,
+      "totalTicks": 36,
+      "durationSeconds": 1.5,
+      "timeline": [
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_000.png",
+          "tick": 0,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_001.png",
+          "tick": 1,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_002.png",
+          "tick": 2,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_003.png",
+          "tick": 3,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_004.png",
+          "tick": 4,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_005.png",
+          "tick": 5,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_006.png",
+          "tick": 6,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_007.png",
+          "tick": 7,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_008.png",
+          "tick": 8,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_009.png",
+          "tick": 9,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_010.png",
+          "tick": 10,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_011.png",
+          "tick": 11,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_012.png",
+          "tick": 12,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_013.png",
+          "tick": 13,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_014.png",
+          "tick": 14,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_015.png",
+          "tick": 15,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_016.png",
+          "tick": 16,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_017.png",
+          "tick": 17,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_018.png",
+          "tick": 18,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_019.png",
+          "tick": 19,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_020.png",
+          "tick": 20,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_021.png",
+          "tick": 21,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_022.png",
+          "tick": 22,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_023.png",
+          "tick": 23,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_024.png",
+          "tick": 24,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_025.png",
+          "tick": 25,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_026.png",
+          "tick": 26,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_027.png",
+          "tick": 27,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_028.png",
+          "tick": 28,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_029.png",
+          "tick": 29,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_030.png",
+          "tick": 30,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_031.png",
+          "tick": 31,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_032.png",
+          "tick": 32,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_033.png",
+          "tick": 33,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_034.png",
+          "tick": 34,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/05_Transicion_Fase2/05_Transicion_Fase2_035.png",
+          "tick": 35,
+          "holdTicks": 1
+        }
+      ],
+      "originalDrawings": 12,
+      "canvas": [
+        2048,
+        2048
+      ],
+      "pivot": [
+        0.5,
+        0.0625
+      ]
+    },
+    {
+      "name": "06_Fase2_Llanto",
+      "loop": true,
+      "keyframes": 36,
+      "totalTicks": 36,
+      "durationSeconds": 1.5,
+      "timeline": [
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_000.png",
+          "tick": 0,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_001.png",
+          "tick": 1,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_002.png",
+          "tick": 2,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_003.png",
+          "tick": 3,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_004.png",
+          "tick": 4,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_005.png",
+          "tick": 5,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_006.png",
+          "tick": 6,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_007.png",
+          "tick": 7,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_008.png",
+          "tick": 8,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_009.png",
+          "tick": 9,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_010.png",
+          "tick": 10,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_011.png",
+          "tick": 11,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_012.png",
+          "tick": 12,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_013.png",
+          "tick": 13,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_014.png",
+          "tick": 14,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_015.png",
+          "tick": 15,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_016.png",
+          "tick": 16,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_017.png",
+          "tick": 17,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_018.png",
+          "tick": 18,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_019.png",
+          "tick": 19,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_020.png",
+          "tick": 20,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_021.png",
+          "tick": 21,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_022.png",
+          "tick": 22,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_023.png",
+          "tick": 23,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_024.png",
+          "tick": 24,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_025.png",
+          "tick": 25,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_026.png",
+          "tick": 26,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_027.png",
+          "tick": 27,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_028.png",
+          "tick": 28,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_029.png",
+          "tick": 29,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_030.png",
+          "tick": 30,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_031.png",
+          "tick": 31,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_032.png",
+          "tick": 32,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_033.png",
+          "tick": 33,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_034.png",
+          "tick": 34,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/06_Fase2_Llanto/06_Fase2_Llanto_035.png",
+          "tick": 35,
+          "holdTicks": 1
+        }
+      ],
+      "originalDrawings": 12,
+      "canvas": [
+        2048,
+        2048
+      ],
+      "pivot": [
+        0.5,
+        0.0625
+      ]
+    },
+    {
+      "name": "07_Derrota_Nocaut",
+      "loop": false,
+      "keyframes": 48,
+      "totalTicks": 48,
+      "durationSeconds": 2,
+      "timeline": [
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_000.png",
+          "tick": 0,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_001.png",
+          "tick": 1,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_002.png",
+          "tick": 2,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_003.png",
+          "tick": 3,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_004.png",
+          "tick": 4,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_005.png",
+          "tick": 5,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_006.png",
+          "tick": 6,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_007.png",
+          "tick": 7,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_008.png",
+          "tick": 8,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_009.png",
+          "tick": 9,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_010.png",
+          "tick": 10,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_011.png",
+          "tick": 11,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_012.png",
+          "tick": 12,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_013.png",
+          "tick": 13,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_014.png",
+          "tick": 14,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_015.png",
+          "tick": 15,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_016.png",
+          "tick": 16,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_017.png",
+          "tick": 17,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_018.png",
+          "tick": 18,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_019.png",
+          "tick": 19,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_020.png",
+          "tick": 20,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_021.png",
+          "tick": 21,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_022.png",
+          "tick": 22,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_023.png",
+          "tick": 23,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_024.png",
+          "tick": 24,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_025.png",
+          "tick": 25,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_026.png",
+          "tick": 26,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_027.png",
+          "tick": 27,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_028.png",
+          "tick": 28,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_029.png",
+          "tick": 29,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_030.png",
+          "tick": 30,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_031.png",
+          "tick": 31,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_032.png",
+          "tick": 32,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_033.png",
+          "tick": 33,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_034.png",
+          "tick": 34,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_035.png",
+          "tick": 35,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_036.png",
+          "tick": 36,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_037.png",
+          "tick": 37,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_038.png",
+          "tick": 38,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_039.png",
+          "tick": 39,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_040.png",
+          "tick": 40,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_041.png",
+          "tick": 41,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_042.png",
+          "tick": 42,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_043.png",
+          "tick": 43,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_044.png",
+          "tick": 44,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_045.png",
+          "tick": 45,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_046.png",
+          "tick": 46,
+          "holdTicks": 1
+        },
+        {
+          "sprite": "Sprites/07_Derrota_Nocaut/07_Derrota_Nocaut_047.png",
+          "tick": 47,
+          "holdTicks": 1
+        }
+      ],
+      "originalDrawings": 12,
+      "canvas": [
+        2048,
+        2048
+      ],
+      "pivot": [
+        0.5,
+        0.0625
+      ]
+    }
+  ],
+  "events": {
+    "tongue": {
+      "animation": "03_Ataque_Lengua",
+      "anticipationUntilFrame": 11,
+      "extendFrames": [
+        12,
+        18
+      ],
+      "activeFrames": [
+        18,
+        24
+      ],
+      "retractFrames": [
+        24,
+        30
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "fullMapLength": "Configurable por el ancho real del nivel",
+      "mouthAnchors": [
+        {
+          "frame": 0,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 1,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 2,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 3,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 4,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 5,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 6,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 7,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 8,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 9,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 10,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 11,
+          "x": 2672,
+          "y": 784
+        },
+        {
+          "frame": 12,
+          "x": 2660,
+          "y": 804
+        },
+        {
+          "frame": 13,
+          "x": 2636,
+          "y": 828
+        },
+        {
+          "frame": 14,
+          "x": 2512,
+          "y": 892
+        },
+        {
+          "frame": 15,
+          "x": 2496,
+          "y": 904
+        },
+        {
+          "frame": 16,
+          "x": 2428,
+          "y": 924
+        },
+        {
+          "frame": 17,
+          "x": 2296,
+          "y": 952
+        },
+        {
+          "frame": 18,
+          "x": 2260,
+          "y": 980
+        },
+        {
+          "frame": 19,
+          "x": 2260,
+          "y": 980
+        },
+        {
+          "frame": 20,
+          "x": 2264,
+          "y": 980
+        },
+        {
+          "frame": 21,
+          "x": 2264,
+          "y": 980
+        },
+        {
+          "frame": 22,
+          "x": 2304,
+          "y": 972
+        },
+        {
+          "frame": 23,
+          "x": 2436,
+          "y": 964
+        },
+        {
+          "frame": 24,
+          "x": 2464,
+          "y": 956
+        },
+        {
+          "frame": 25,
+          "x": 2476,
+          "y": 944
+        },
+        {
+          "frame": 26,
+          "x": 2592,
+          "y": 936
+        },
+        {
+          "frame": 27,
+          "x": 2596,
+          "y": 928
+        },
+        {
+          "frame": 28,
+          "x": 2584,
+          "y": 932
+        },
+        {
+          "frame": 29,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 30,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 31,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 32,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 33,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 34,
+          "x": 2648,
+          "y": 1008
+        },
+        {
+          "frame": 35,
+          "x": 2648,
+          "y": 1008
+        }
+      ],
+      "bakedTongue": true,
+      "additionalTongueRenderer": false
+    },
+    "mosquitoes": {
+      "animation": "04_Escupir_Mosquitos",
+      "spawnFrames": [
+        16,
+        20,
+        24
+      ],
+      "count": 3,
+      "useExistingEnemyPrefab": true,
+      "mouthAnchors": [
+        {
+          "frame": 0,
+          "x": 1728,
+          "y": 1228
+        },
+        {
+          "frame": 1,
+          "x": 1728,
+          "y": 1232
+        },
+        {
+          "frame": 2,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 3,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 4,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 5,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 6,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 7,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 8,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 9,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 10,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 11,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 12,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 13,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 14,
+          "x": 604,
+          "y": 852
+        },
+        {
+          "frame": 15,
+          "x": 584,
+          "y": 952
+        },
+        {
+          "frame": 16,
+          "x": 492,
+          "y": 1008
+        },
+        {
+          "frame": 17,
+          "x": 336,
+          "y": 1028
+        },
+        {
+          "frame": 18,
+          "x": 376,
+          "y": 1080
+        },
+        {
+          "frame": 19,
+          "x": 356,
+          "y": 1052
+        },
+        {
+          "frame": 20,
+          "x": 512,
+          "y": 860
+        },
+        {
+          "frame": 21,
+          "x": 436,
+          "y": 784
+        },
+        {
+          "frame": 22,
+          "x": 436,
+          "y": 832
+        },
+        {
+          "frame": 23,
+          "x": 504,
+          "y": 872
+        },
+        {
+          "frame": 24,
+          "x": 504,
+          "y": 916
+        },
+        {
+          "frame": 25,
+          "x": 492,
+          "y": 912
+        },
+        {
+          "frame": 26,
+          "x": 508.8,
+          "y": 936
+        },
+        {
+          "frame": 27,
+          "x": 504,
+          "y": 748
+        },
+        {
+          "frame": 28,
+          "x": 532,
+          "y": 736
+        },
+        {
+          "frame": 29,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 30,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 31,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 32,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 33,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 34,
+          "x": 600,
+          "y": 1008
+        },
+        {
+          "frame": 35,
+          "x": 600,
+          "y": 1008
+        }
+      ]
+    },
+    "phaseTwo": {
+      "transition": "05_Transicion_Fase2",
+      "loop": "06_Fase2_Llanto",
+      "fallingTears": "Entidades independientes emitidas desde arriba del area jugable",
+      "healthThreshold": "Configurable en el controlador existente"
+    },
+    "knockout": {
+      "animation": "07_Derrota_Nocaut",
+      "disableAttacksAtStart": true,
+      "holdFinalFrame": true
+    }
+  }
+}

@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: 61a7d3ca1198e254ea1efcdb458259da
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5511296749325038645
+    second: 01_Entrada_Agua_019_0
+  - first:
+      213: -4184699940531932341
+    second: 01_Entrada_Agua_019_1
+  - first:
+      213: -4028500996577742572
+    second: 01_Entrada_Agua_019_2
+  - first:
+      213: 5073484230369073440
+    second: 01_Entrada_Agua_019_3
+  - first:
+      213: -326988041367236875
+    second: 01_Entrada_Agua_019_4
+  - first:
+      213: 990563362193750863
+    second: 01_Entrada_Agua_019_5
+  - first:
+      213: 4565755013624158559
+    second: 01_Entrada_Agua_019_6
+  - first:
+      213: 3191171033371320680
+    second: 01_Entrada_Agua_019_7
+  - first:
+      213: -7918573112930037340
+    second: 01_Entrada_Agua_019_8
+  - first:
+      213: 3400104093483848969
+    second: 01_Entrada_Agua_019_9
+  - first:
+      213: -4790964878020495580
+    second: 01_Entrada_Agua_019_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.0625}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_Entrada_Agua_019_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 196
+        width: 31
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534b843813f0c7c40800000000000000
+      internalID: 5511296749325038645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Entrada_Agua_019_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 40
+        width: 367
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43fef85395fce5c0800000000000000
+      internalID: -4184699940531932341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Entrada_Agua_019_2
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 164
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4113da100b3e718c0800000000000000
+      internalID: -4028500996577742572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Entrada_Agua_019_3
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 101
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029d1bce603a86640800000000000000
+      internalID: 5073484230369073440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Entrada_Agua_019_4
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 98
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe418cdb1e467bf0800000000000000
+      internalID: -326988041367236875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Entrada_Agua_019_5
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 71
+        width: 49
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b331331203fbd00800000000000000
+      internalID: 990563362193750863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Entrada_Agua_019_6
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 62
+        width: 42
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59d6869ef1dc5f30800000000000000
+      internalID: 4565755013624158559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Entrada_Agua_019_7
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 50
+        width: 55
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8612d95b521594c20800000000000000
+      internalID: 3191171033371320680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Entrada_Agua_019_8
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 47
+        width: 70
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a198db45b39b1290800000000000000
+      internalID: -7918573112930037340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Entrada_Agua_019_9
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 36
+        width: 68
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905d47398a89f2f20800000000000000
+      internalID: 3400104093483848969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Entrada_Agua_019_10
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 33
+        width: 66
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427373ab3d2138db0800000000000000
+      internalID: -4790964878020495580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_Entrada_Agua_019_0: 5511296749325038645
+      01_Entrada_Agua_019_1: -4184699940531932341
+      01_Entrada_Agua_019_10: -4790964878020495580
+      01_Entrada_Agua_019_2: -4028500996577742572
+      01_Entrada_Agua_019_3: 5073484230369073440
+      01_Entrada_Agua_019_4: -326988041367236875
+      01_Entrada_Agua_019_5: 990563362193750863
+      01_Entrada_Agua_019_6: 4565755013624158559
+      01_Entrada_Agua_019_7: 3191171033371320680
+      01_Entrada_Agua_019_8: -7918573112930037340
+      01_Entrada_Agua_019_9: 3400104093483848969
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

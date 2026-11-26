@@ -1,0 +1,10 @@
+Meta de 8 enemigos: cueva ausente con 7, entrada al superar 8.
+Espera voluntaria comprobada durante mas del tiempo de recorrido: sin transicion ni jefe.
+Trigger probado fuera y dentro de la abertura; sin activacion en la roca.
+Solo una transicion; controles y fisica bloqueados temporalmente.
+Iris: pausa estable, fotograma negro observado=True, duracion=1.55s, camara y controles restaurados.
+Interior: sin tronco, techo/suelo sin colliders, contacto con estalactita en reposo sin dano.
+Tres caidas coordinadas: maximo activo=1; aviso=1.05s; collider solo en caida; pausa estable.
+Impacto real: vida 3->2, una aplicacion de dano y desaparicion tras impacto.
+Agua conservada, luz calida sigue a Anton.
+Jefe: presentacion original completada, controles restaurados, estalactitas retiradas, agua conservada.

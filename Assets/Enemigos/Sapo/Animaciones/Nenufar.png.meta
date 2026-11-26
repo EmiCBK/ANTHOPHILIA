@@ -1,0 +1,2223 @@
+fileFormatVersion: 2
+guid: 18e5a4abc6e21a249828fdf6f01ba2f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7905340146429761662
+    second: Nenufar_0
+  - first:
+      213: -5245992954971344124
+    second: Nenufar_1
+  - first:
+      213: -3665024771088784525
+    second: Nenufar_2
+  - first:
+      213: 395538013936161464
+    second: Nenufar_3
+  - first:
+      213: 4585238853953413236
+    second: Nenufar_4
+  - first:
+      213: -4485487776063327763
+    second: Nenufar_5
+  - first:
+      213: -7054182550500827564
+    second: Nenufar_6
+  - first:
+      213: -1153159516587508039
+    second: Nenufar_7
+  - first:
+      213: -7965247635311756961
+    second: Nenufar_8
+  - first:
+      213: 586661810294830518
+    second: Nenufar_9
+  - first:
+      213: 5998137927699335335
+    second: Nenufar_10
+  - first:
+      213: -8854837381220272617
+    second: Nenufar_11
+  - first:
+      213: 6661625516327436834
+    second: Nenufar_12
+  - first:
+      213: 2643446078726049753
+    second: Nenufar_13
+  - first:
+      213: 6877923754543717977
+    second: Nenufar_14
+  - first:
+      213: 5045275256585914577
+    second: Nenufar_15
+  - first:
+      213: -6976149272910444982
+    second: Nenufar_16
+  - first:
+      213: 2453913964345270484
+    second: Nenufar_17
+  - first:
+      213: 1026715106202285250
+    second: Nenufar_18
+  - first:
+      213: -6511401367478974803
+    second: Nenufar_19
+  - first:
+      213: -5666894854041030777
+    second: Nenufar_20
+  - first:
+      213: -8391065978474481792
+    second: Nenufar_21
+  - first:
+      213: -3297224610723685627
+    second: Nenufar_22
+  - first:
+      213: -8675007247958269502
+    second: Nenufar_23
+  - first:
+      213: -2287242506459209324
+    second: Nenufar_24
+  - first:
+      213: 3179901449181450041
+    second: Nenufar_25
+  - first:
+      213: 6524486907406744014
+    second: Nenufar_26
+  - first:
+      213: -6909442347526749240
+    second: Nenufar_27
+  - first:
+      213: -8321441246435691449
+    second: Nenufar_28
+  - first:
+      213: 5811556011482450742
+    second: Nenufar_29
+  - first:
+      213: 1318373815408685592
+    second: Nenufar_30
+  - first:
+      213: 7237291448363469959
+    second: Nenufar_31
+  - first:
+      213: 1765365646295948921
+    second: Nenufar_32
+  - first:
+      213: -8800502057905501928
+    second: Nenufar_33
+  - first:
+      213: -5914346157402801325
+    second: Nenufar_34
+  - first:
+      213: -4964475214824867180
+    second: Nenufar_35
+  - first:
+      213: -1010622004995497271
+    second: Nenufar_36
+  - first:
+      213: 5911479110568038372
+    second: Nenufar_37
+  - first:
+      213: -3520835701539045076
+    second: Nenufar_38
+  - first:
+      213: -2558399056254767757
+    second: Nenufar_39
+  - first:
+      213: 3910477799516022580
+    second: Nenufar_40
+  - first:
+      213: -8567458994716809488
+    second: Nenufar_41
+  - first:
+      213: -3750621726045232232
+    second: Nenufar_42
+  - first:
+      213: -8249979531546770205
+    second: Nenufar_43
+  - first:
+      213: -5613729175187941115
+    second: Nenufar_44
+  - first:
+      213: 1983659766128723086
+    second: Nenufar_45
+  - first:
+      213: -7592969985806804975
+    second: Nenufar_46
+  - first:
+      213: -7915204640287110932
+    second: Nenufar_47
+  - first:
+      213: -976166418716615503
+    second: Nenufar_48
+  - first:
+      213: -7350437394448728303
+    second: Nenufar_49
+  - first:
+      213: -2844581945032921719
+    second: Nenufar_50
+  - first:
+      213: 3501313162843112271
+    second: Nenufar_51
+  - first:
+      213: 2946630882263791858
+    second: Nenufar_52
+  - first:
+      213: -2438490917779862192
+    second: Nenufar_53
+  - first:
+      213: -3094491964217922565
+    second: Nenufar_54
+  - first:
+      213: 6742763333532782198
+    second: Nenufar_55
+  - first:
+      213: 1029281203975633605
+    second: Nenufar_56
+  - first:
+      213: 3559752919359133045
+    second: Nenufar_57
+  - first:
+      213: -2107734829652723521
+    second: Nenufar_58
+  - first:
+      213: -1011575967347136274
+    second: Nenufar_59
+  - first:
+      213: -2715151025102834882
+    second: Nenufar_60
+  - first:
+      213: 3588284537463659127
+    second: Nenufar_61
+  - first:
+      213: -765530774278272536
+    second: Nenufar_62
+  - first:
+      213: -5274766134070281391
+    second: Nenufar_63
+  - first:
+      213: 5437949372273682189
+    second: Nenufar_64
+  - first:
+      213: -2008048159414815561
+    second: Nenufar_65
+  - first:
+      213: -3103265103835036585
+    second: Nenufar_66
+  - first:
+      213: -6312787110639607410
+    second: Nenufar_67
+  - first:
+      213: -7636879962972794719
+    second: Nenufar_68
+  - first:
+      213: 2337392219211828628
+    second: Nenufar_69
+  - first:
+      213: 7896031397571706148
+    second: Nenufar_70
+  - first:
+      213: 1186024204556878451
+    second: Nenufar_71
+  - first:
+      213: -7167654410201439849
+    second: Nenufar_72
+  - first:
+      213: 1325394886763150189
+    second: Nenufar_73
+  - first:
+      213: 7435801640002570498
+    second: Nenufar_74
+  - first:
+      213: 6722558044877956561
+    second: Nenufar_75
+  - first:
+      213: 910042389119172474
+    second: Nenufar_76
+  - first:
+      213: -4985666923170827095
+    second: Nenufar_77
+  - first:
+      213: -6384905719788394962
+    second: Nenufar_78
+  - first:
+      213: -7046952599255492476
+    second: Nenufar_79
+  - first:
+      213: -8695021170515665802
+    second: Nenufar_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nenufar_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 628
+        width: 49
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2876b6765079a4290800000000000000
+      internalID: -7905340146429761662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_1
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 530
+        width: 224
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4033bb0b33d7237b0800000000000000
+      internalID: -5245992954971344124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_2
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 562
+        width: 303
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373ee3a8367332dc0800000000000000
+      internalID: -3665024771088784525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_3
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 707
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b214df5abb3d7500800000000000000
+      internalID: 395538013936161464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_4
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 699
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470663ca17a02af30800000000000000
+      internalID: 4585238853953413236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_5
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 715
+        width: 34
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1736ff1a850c1c0800000000000000
+      internalID: -4485487776063327763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_6
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 517
+        width: 226
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e93a058528a1e90800000000000000
+      internalID: -7054182550500827564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_7
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 707
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9beb07487872fffe0800000000000000
+      internalID: -1153159516587508039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_8
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 711
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59f8353a71c57190800000000000000
+      internalID: -7965247635311756961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_9
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 494
+        width: 323
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b539e5eecd342800800000000000000
+      internalID: 586661810294830518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_10
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 588
+        width: 186
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8015e6aaaad3350800000000000000
+      internalID: 5998137927699335335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_11
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 550
+        width: 154
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716f384115c4d1580800000000000000
+      internalID: -8854837381220272617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_12
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 691
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222006fbc19d27c50800000000000000
+      internalID: 6661625516327436834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_13
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 689
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df8d59f3386fa420800000000000000
+      internalID: 2643446078726049753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_14
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 661
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e9cc5c63b437f50800000000000000
+      internalID: 6877923754543717977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_15
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 657
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d80fd66d1b640640800000000000000
+      internalID: 5045275256585914577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_16
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 665
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46c210923dbf2f90800000000000000
+      internalID: -6976149272910444982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_17
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 645
+        width: 19
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0ab2acfbd0e0220800000000000000
+      internalID: 2453913964345270484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_18
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 630
+        width: 15
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4f6b603ff9f3e00800000000000000
+      internalID: 1026715106202285250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_19
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 663
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da64c6584fad2a5a0800000000000000
+      internalID: -6511401367478974803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_20
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 562
+        width: 100
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f256d97252b51b0800000000000000
+      internalID: -5666894854041030777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_21
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 641
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087b92a43f1fc8b80800000000000000
+      internalID: -8391065978474481792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_22
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 644
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b932d9fa7ed32d0800000000000000
+      internalID: -3297224610723685627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_23
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 648
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c12281cede2c9780800000000000000
+      internalID: -8675007247958269502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_24
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 648
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49123570f051240e0800000000000000
+      internalID: -2287242506459209324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_25
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 634
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93fc53b2587412c20800000000000000
+      internalID: 3179901449181450041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_26
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 552
+        width: 49
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec97aa92642ab8a50800000000000000
+      internalID: 6524486907406744014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_27
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 642
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c380afeacabc10a0800000000000000
+      internalID: -6909442347526749240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_28
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 622
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744bae6764d448c80800000000000000
+      internalID: -8321441246435691449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_29
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 577
+        width: 71
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b82b8c66bc6a050800000000000000
+      internalID: 5811556011482450742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_30
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 616
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8127c94000ecb4210800000000000000
+      internalID: 1318373815408685592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_31
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 618
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c4dab3a36007460800000000000000
+      internalID: 7237291448363469959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_32
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 624
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ed526b3b6df7810800000000000000
+      internalID: 1765365646295948921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_33
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 624
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819c27161065ed580800000000000000
+      internalID: -8800502057905501928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_34
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 550
+        width: 127
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b3f4161850ceda0800000000000000
+      internalID: -5914346157402801325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_35
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 626
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49af1245814aa1bb0800000000000000
+      internalID: -4964475214824867180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_36
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 624
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2ec0614ac89f1f0800000000000000
+      internalID: -1010622004995497271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_37
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 548
+        width: 84
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efcc824eeac90250800000000000000
+      internalID: 5911479110568038372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_38
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 584
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c218049659a732fc0800000000000000
+      internalID: -3520835701539045076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_39
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 610
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d6d320d9dbe7cd0800000000000000
+      internalID: -2558399056254767757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_40
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 608
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437243e07dec44630800000000000000
+      internalID: 3910477799516022580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_41
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 612
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6ed28cf654a1980800000000000000
+      internalID: -8567458994716809488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_42
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 593
+        width: 52
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893263c696d13fbc0800000000000000
+      internalID: -3750621726045232232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_43
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 484
+        width: 279
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e449e9835f228d80800000000000000
+      internalID: -8249979531546770205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_44
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 567
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5091da7de070812b0800000000000000
+      internalID: -5613729175187941115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_45
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 568
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8446532c00678b10800000000000000
+      internalID: 1983659766128723086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_46
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 550
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11858c5f60a50a690800000000000000
+      internalID: -7592969985806804975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_47
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 573
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8c923f05b872290800000000000000
+      internalID: -7915204640287110932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_48
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 586
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc1bba60d5f372f0800000000000000
+      internalID: -976166418716615503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_49
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 2000
+        height: 583
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fb22052200ef990800000000000000
+      internalID: -7350437394448728303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_50
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 567
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98da2dfcac30688d0800000000000000
+      internalID: -2844581945032921719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_51
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 566
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43c9a655c9279030800000000000000
+      internalID: 3501313162843112271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_52
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 550
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8778dec2984e820800000000000000
+      internalID: 2946630882263791858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_53
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 562
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d07b11e6db82ed0800000000000000
+      internalID: -2438490917779862192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_54
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 568
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb6d7034f72e05d0800000000000000
+      internalID: -3094491964217922565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_55
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 570
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e00c3f68b139d50800000000000000
+      internalID: 6742763333532782198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_56
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 564
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca34f83dcdb84e00800000000000000
+      internalID: 1029281203975633605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_57
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 558
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5759f867b68c66130800000000000000
+      internalID: 3559752919359133045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_58
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 554
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8b4d5f652dfb2e0800000000000000
+      internalID: -2107734829652723521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_59
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 546
+        width: 42
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8a3fa640926f1f0800000000000000
+      internalID: -1011575967347136274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_60
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 554
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3335353788d15ad0800000000000000
+      internalID: -2715151025102834882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_61
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 544
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a5c8876c52cc130800000000000000
+      internalID: 3588284537463659127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_62
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 536
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9838611d94065f0800000000000000
+      internalID: -765530774278272536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_63
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 546
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bfa71e5244cc6b0800000000000000
+      internalID: -5274766134070281391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_64
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 512
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d076ee0842a777b40800000000000000
+      internalID: 5437949372273682189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_65
+      rect:
+        serializedVersion: 2
+        x: 2007
+        y: 472
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4f33e86daf124e0800000000000000
+      internalID: -2008048159414815561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_66
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 482
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7540c0274dcfee4d0800000000000000
+      internalID: -3103265103835036585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_67
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 377
+        width: 5
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8169a7c1997468a0800000000000000
+      internalID: -6312787110639607410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_68
+      rect:
+        serializedVersion: 2
+        x: 2027
+        y: 383
+        width: 50
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a055b6b22a540690800000000000000
+      internalID: -7636879962972794719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_69
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 391
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d02eed6d5107020800000000000000
+      internalID: 2337392219211828628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_70
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 341
+        width: 52
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42db79b98b6549d60800000000000000
+      internalID: 7896031397571706148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_71
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 327
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372c0afeaba957010800000000000000
+      internalID: 1186024204556878451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_72
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 329
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7916e2f2a40678c90800000000000000
+      internalID: -7167654410201439849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_73
+      rect:
+        serializedVersion: 2
+        x: 2055
+        y: 325
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6bf2a490afb46210800000000000000
+      internalID: 1325394886763150189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_74
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 280
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209ce9ce136413760800000000000000
+      internalID: 7435801640002570498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_75
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 272
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d525e69ce25b4d50800000000000000
+      internalID: 6722558044877956561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_76
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 276
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ffef53bbe11ac00800000000000000
+      internalID: 910042389119172474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_77
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 212
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4fcfb395a5fcab0800000000000000
+      internalID: -4985666923170827095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_78
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 97
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2627a793124467a0800000000000000
+      internalID: -6384905719788394962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_79
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 87
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4885c5482f1343e90800000000000000
+      internalID: -7046952599255492476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nenufar_80
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 0
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c99e84054155780800000000000000
+      internalID: -8695021170515665802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Nenufar_0: -7905340146429761662
+      Nenufar_1: -5245992954971344124
+      Nenufar_10: 5998137927699335335
+      Nenufar_11: -8854837381220272617
+      Nenufar_12: 6661625516327436834
+      Nenufar_13: 2643446078726049753
+      Nenufar_14: 6877923754543717977
+      Nenufar_15: 5045275256585914577
+      Nenufar_16: -6976149272910444982
+      Nenufar_17: 2453913964345270484
+      Nenufar_18: 1026715106202285250
+      Nenufar_19: -6511401367478974803
+      Nenufar_2: -3665024771088784525
+      Nenufar_20: -5666894854041030777
+      Nenufar_21: -8391065978474481792
+      Nenufar_22: -3297224610723685627
+      Nenufar_23: -8675007247958269502
+      Nenufar_24: -2287242506459209324
+      Nenufar_25: 3179901449181450041
+      Nenufar_26: 6524486907406744014
+      Nenufar_27: -6909442347526749240
+      Nenufar_28: -8321441246435691449
+      Nenufar_29: 5811556011482450742
+      Nenufar_3: 395538013936161464
+      Nenufar_30: 1318373815408685592
+      Nenufar_31: 7237291448363469959
+      Nenufar_32: 1765365646295948921
+      Nenufar_33: -8800502057905501928
+      Nenufar_34: -5914346157402801325
+      Nenufar_35: -4964475214824867180
+      Nenufar_36: -1010622004995497271
+      Nenufar_37: 5911479110568038372
+      Nenufar_38: -3520835701539045076
+      Nenufar_39: -2558399056254767757
+      Nenufar_4: 4585238853953413236
+      Nenufar_40: 3910477799516022580
+      Nenufar_41: -8567458994716809488
+      Nenufar_42: -3750621726045232232
+      Nenufar_43: -8249979531546770205
+      Nenufar_44: -5613729175187941115
+      Nenufar_45: 1983659766128723086
+      Nenufar_46: -7592969985806804975
+      Nenufar_47: -7915204640287110932
+      Nenufar_48: -976166418716615503
+      Nenufar_49: -7350437394448728303
+      Nenufar_5: -4485487776063327763
+      Nenufar_50: -2844581945032921719
+      Nenufar_51: 3501313162843112271
+      Nenufar_52: 2946630882263791858
+      Nenufar_53: -2438490917779862192
+      Nenufar_54: -3094491964217922565
+      Nenufar_55: 6742763333532782198
+      Nenufar_56: 1029281203975633605
+      Nenufar_57: 3559752919359133045
+      Nenufar_58: -2107734829652723521
+      Nenufar_59: -1011575967347136274
+      Nenufar_6: -7054182550500827564
+      Nenufar_60: -2715151025102834882
+      Nenufar_61: 3588284537463659127
+      Nenufar_62: -765530774278272536
+      Nenufar_63: -5274766134070281391
+      Nenufar_64: 5437949372273682189
+      Nenufar_65: -2008048159414815561
+      Nenufar_66: -3103265103835036585
+      Nenufar_67: -6312787110639607410
+      Nenufar_68: -7636879962972794719
+      Nenufar_69: 2337392219211828628
+      Nenufar_7: -1153159516587508039
+      Nenufar_70: 7896031397571706148
+      Nenufar_71: 1186024204556878451
+      Nenufar_72: -7167654410201439849
+      Nenufar_73: 1325394886763150189
+      Nenufar_74: 7435801640002570498
+      Nenufar_75: 6722558044877956561
+      Nenufar_76: 910042389119172474
+      Nenufar_77: -4985666923170827095
+      Nenufar_78: -6384905719788394962
+      Nenufar_79: -7046952599255492476
+      Nenufar_8: -7965247635311756961
+      Nenufar_80: -8695021170515665802
+      Nenufar_9: 586661810294830518
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

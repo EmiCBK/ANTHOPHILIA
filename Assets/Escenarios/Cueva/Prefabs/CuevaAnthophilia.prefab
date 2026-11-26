@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4311295780256798783
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5130948020776682962}
+  - component: {fileID: 2760538900885621335}
+  m_Layer: 0
+  m_Name: CuevaAnthophilia
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5130948020776682962
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4311295780256798783}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2760538900885621335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4311295780256798783}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e1451d1c4c9aa246b2919ffcbb5f02c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TramoCueva
+  fondo: {fileID: 21300000, guid: 5d8b235ec87ee1d44adbe5648ebd7311, type: 3}
+  entradaPrefab: {fileID: 7004007857081780265, guid: 4cbf9303b5b215a479e5857d5dd912a2, type: 3}
+  techoPrefab: {fileID: 6401106142629253887, guid: 177208e815c139b40926a33a6ef8bb86, type: 3}
+  sueloPrefab: {fileID: 2187642667597925419, guid: 7f6327528a3c67e49bce758e1cb5d38a, type: 3}
+  estalactitaPrefab: {fileID: 6871632143925066898, guid: 842315228d223e144ab218c39f34f614, type: 3}
+  materialCueva: {fileID: 2100000, guid: 38e64e5e13979aa49a520ed478228d18, type: 2}
+  materialIris: {fileID: 2100000, guid: 9c020497994e2a14ca48481419b1cdb1, type: 2}
+  velocidadAparicion: 3
+  duracionTransicion: 1.5
+  acercamientoCamara: 0.12
+  velocidadRecorrido: 0.85
+  alturaTecho: 0.195
+  escalaVerticalTecho: 0.3
+  cantidadEstalactitas: 12
+  alturaEstalactitas: 5.22
+  intervaloMinimoCaidas: 0.35
+  intervaloMaximoCaidas: 0.35
+  duracionAviso: 0.7
+  amplitudAviso: 0.075
+  velocidadCaida: 6.5
+  danioEstalactita: 1
+  tiempoDesaparicionImpacto: 0.2
+  luzAmbienteInterior: 0.48
+  intensidadLuzAnton: 1.15
+  radioLuzAnton: 4.2
+  ambienteCueva: {fileID: 0}
+  volumenBosqueInterior: 0.55
+  volumenAmbienteCueva: 0.5

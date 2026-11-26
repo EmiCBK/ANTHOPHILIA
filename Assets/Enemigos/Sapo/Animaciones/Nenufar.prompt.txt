@@ -1,0 +1,4 @@
+Generated with the built-in image_gen tool. Transparent PNG.
+Style reference: Temp/AjustesEnemigos.png (game scene).
+
+Create one transparent PNG game sprite: a single wide oval water lily pad (nenufar leaf) viewed from a shallow elevated side angle, to support a squat cartoon frog in a side-scrolling game. Thick slightly irregular near-black hand ink outlines, muted olive green flat cel shaded fill, pale olive few veins, dark green thin underside. Match the hand drawn 1930s cartoon swamp aesthetic of the reference scene frog. Leaf only, no frog, no flower, no water, no scenery, no text. Wide flattened ellipse with a characteristic triangular notch at front right, subtle organic contour, mostly flat upper surface suitable for standing frog. Centered with small transparent margins. Width about 3 times its height. Reference image is style only. Save final generated image into project Assets/Arte/Sapo/Nenufar.png if possible.
